@@ -45,13 +45,13 @@ const Navbar = () => {
   return (
     <div className="h-36 bg-gray-50 border-b-4 border-blue-400">
       <div className="w-11/12 mx-auto flex items-center justify-between relative">
-        {/* Logo & Institution Name */}
+        {/* Logo & Institution Name *****/}
         <div>
           <figure>
             <img src={logo} alt="logo" className="w-40 mx-auto pt-10" />
           </figure>
           <h1 className="absolute left-2 -bottom-4 text-sm font-bold text-center text-blue-700 pt-4">
-            Go & Get Car Rentals
+            Go & Get Car Rentalssssss
           </h1>
         </div>
 
